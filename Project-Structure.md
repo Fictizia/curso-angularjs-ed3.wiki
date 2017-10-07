@@ -26,12 +26,12 @@ First at all, just say that there is a lot of different forms to structure your 
 
 ### Naming
 
-**Files and folders**: _name-of-file_
-**Variables**: CamelCase _nameOfVariable_
-**Functions**: CamelCase _nameOfFunction()_
-**Classes**: UpperCamelCase _NameOfFunction()_
+- **Files and folders**: _name-of-file_
+- **Variables**: CamelCase _nameOfVariable_
+- **Functions**: CamelCase _nameOfFunction()_
+- **Classes**: UpperCamelCase _NameOfFunction()_
 
-#### Controllers
+### Controllers
 For Controllers, we will use UpperCamelCase, with "Controller" as the ending word in the controller name, but not in the file. Example:
 
 **controllers/user.js**
@@ -42,7 +42,7 @@ app.module('app').
 function userController(...) { ... }
 ```
 
-#### Services
+### Services
 For Services, just the name of what it do, in camelCase. Example:
 
 **services/user.js**
@@ -53,7 +53,7 @@ angular.module("app")
 function userService(...) { ... }
 ```
 
-#### Directives
+### Directives
 A [directive](https://github.com/CodingCarlos/curso-angular/wiki/Directives) is a function totally abstract of the context. It will became a html property, so the naming will be exactly what is. We will use camelCase, in directive.js, and html valid name (separe-words-like-this) as the html tag or param. Example:
 
 **directive/list-element.js**
