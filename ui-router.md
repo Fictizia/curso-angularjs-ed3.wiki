@@ -1,4 +1,4 @@
-When #2 ngRouter don't work right, or you need some views in the same page, there is a solution: **ui.router**. Full documentation is available in [GitHub ui.Router Repository Wiki](https://github.com/angular-ui/ui-router/wiki)
+When [ngRouter](https://github.com/CodingCarlos/curso-angular/wiki/ngRouter) don't work right, or you need some views in the same page, there is a solution: **ui.router**. Full documentation is available in [GitHub ui.Router Repository Wiki](https://github.com/angular-ui/ui-router/wiki)
 
 This is, basically, another implementation of angular routes, but with a better performance, and lots of improvements.
 
@@ -30,12 +30,12 @@ var app = angular.module('app', ['ui.router'])
 
 ```
 
-As you see, is quite similar to #2 ngRouter but with some words changed.
+As you see, is quite similar to [ngRouter](https://github.com/CodingCarlos/curso-angular/wiki/ngRouter) but with some words changed.
  - A route is now a _state_
  - $routeController is now $stateController
  - There is another injection, $urlRouterProvider, that is a url configuration service
 
-Both templating is the same. You can also add controllers, or variables in the same way you used to did in #2 ngRouter.
+Both templating is the same. You can also add controllers, or variables in the same way you used to did in [ngRouter](https://github.com/CodingCarlos/curso-angular/wiki/ngRouter).
 
 The index.html that contains the views would seem something like this:
 
