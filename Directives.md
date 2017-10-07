@@ -1,0 +1,50 @@
+Full information about directives in [Oficial Angular Documentation](https://docs.angularjs.org/guide/directive)
+
+```html
+<directive></directive>
+<div directive></div>
+<div directive="data"></div>
+```
+
+```javascript
+.directive('directive', function() {
+  return {
+    templateUrl: 'my-customer.html'
+  };
+});
+```
+Directives also accept attributes, who can change templates, or internal properties.
+```javascript
+directive('event', function() {
+  return {
+    templateUrl: function(elem, attr) {
+      return 'event-' + attr.type + '.html';
+    }
+  };
+});
+```
+```html
+<event type="comment"></event>
+```
+
+**Restrictions**
+We can restrict the directive type, just by adding a property. The restrict option is typically set to:
+
+'A' - only matches attribute name
+'E' - only matches element name
+'C' - only matches class name
+'M' - only matches comment
+These restrictions can all be combined as needed:
+
+'AEC' - matches either attribute or element or class name
+
+```
+directive('myCustomer', function() {
+  return {
+    restrict: 'E',
+    templateUrl: 'my-customer.html'
+  };
+});
+```
+
+
