@@ -47,4 +47,18 @@ directive('myCustomer', function() {
 });
 ```
 
+--------------------
+
+When using scope to link attributes, if using syntax "=attr", you are creating a js binding between directive scope and original element. To create just a string (passig only the value), use the syntax "@attr" instead [more info](https://stackoverflow.com/questions/21001198/angularjs-directive-passing-string)
+
+```javascript
+return {
+    restrict: 'AE',
+    scope: {
+       max: '@max',
+       progress: '@progress',
+       error: '@error'
+    }
+}
+```
 
