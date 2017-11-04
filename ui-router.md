@@ -4,7 +4,7 @@ This is, basically, another implementation of angular routes, but with a better 
 
 The first step, is adding the script in your index.html, 
 
-`<script src="https://cdnjs.cloudflare.com/ajax/libs/angular-ui-router/1.0.0/angular-ui-router.js">`
+`<script src="https://cdnjs.cloudflare.com/ajax/libs/angular-ui-router/1.0.0/angular-ui-router.js"></script>`
 
 and the module in app.js
 
