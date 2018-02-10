@@ -1,0 +1,1 @@
+Just linking all this to the [Javascript and NodeJS Master, Class 2](https://github.com/Fictizia/Master-en-programacion-de-aplicaciones-con-JavaScript-y-Node.js_ed1/blob/master/teoria/dia2.md#control-de-versiones), which have everything explained ;)
