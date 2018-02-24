@@ -36,8 +36,8 @@ For Controllers, we will use UpperCamelCase, with "Controller" as the ending wor
 
 **controllers/user.js**
 ```javascript
-app.module('app').
-	controller('UserController', userController);
+app.module('app')
+	.controller('UserController', [..., userController]);
 
 function userController(...) { ... }
 ```
@@ -48,7 +48,7 @@ For Services, just the name of what it do, in camelCase. Example:
 **services/user.js**
 ```
 angular.module("app")
-	.factory("user", userService);
+	.factory("user", [..., userService]);
 
 function userService(...) { ... }
 ```
@@ -58,8 +58,8 @@ A [directive](https://github.com/CodingCarlos/curso-angular/wiki/Directives) is 
 
 **directive/list-element.js**
 ```javascript
-app.module('app').
-	directive('listElement', listElementDirective);
+app.module('app')
+	.directive('listElement', [..., listElementDirective]);
 
 function listElementDirective(...) { ... }
 ```
