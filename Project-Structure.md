@@ -46,7 +46,7 @@ function userController(...) { ... }
 For Services, just the name of what it do, in camelCase. Example:
 
 **services/user.js**
-```
+```javascript
 angular.module("app")
 	.factory("user", [..., userService]);
 
