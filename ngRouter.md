@@ -5,7 +5,7 @@ js/app.js
 ```javascript
 angular.module('app', ['ngRoute']);
 
-angular.module('app').config(function($routeProvider) {
+angular.module('app').config(['$routeProvider', function($routeProvider) {
 
 	$routeProvider
 		.when("/", {
@@ -17,7 +17,7 @@ angular.module('app').config(function($routeProvider) {
 		.when("/green", {
 			templateUrl : "views/green.htm"
 		});
-});
+}]);
 ```
 
 index.html
