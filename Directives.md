@@ -62,3 +62,56 @@ return {
 }
 ```
 
+## Link
+
+```javascript
+angular.module('app').directive('miDirectiva', function(miServicio) {
+
+	return {
+	    restrict: 'AE',
+	    scope: {
+	       max: '@max',
+	       progress: '@progress',
+	       error: '@error'
+	    },
+	    link: function(scope, elem, attrs) {
+	    	// 
+	    }
+	}
+
+});
+```
+
+### Link, pre-link and post-link
+```javascript
+angular.module('app').directive('miDirectiva', function(miServicio) {
+
+	return {
+	    restrict: 'AE',
+	    scope: {
+	       max: '@max',
+	       progress: '@progress',
+	       error: '@error'
+	    },
+	    // link: function(scope, elem, attrs) {
+	    // 	//
+	    // }
+	    link: {
+	    	pre: function(scope, elem, attrs) {
+	    		//
+	    		scope.miServicio = miServicio;
+	    	},
+
+	    	link: function(scope, elem, attrs) {
+	    		//
+	    		scope.miServicio.prepare();
+	    	},
+
+	    	post: function(scope, elem, attrs) {
+	    		//
+	    	}
+	    }
+	}
+
+});
+```
