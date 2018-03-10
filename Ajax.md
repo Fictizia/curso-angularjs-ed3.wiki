@@ -18,7 +18,7 @@ $http.get('api.whatever.com/thing')
         // Success !!
     }, function(data, status, headers, config) {
         // Error !!
-    );
+    });
 ```
 
 _Note: You can also use `.post`, `.put`, `.delete`, `.jsonp`, `.head` or `.patch`_
